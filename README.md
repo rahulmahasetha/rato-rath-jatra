@@ -45,9 +45,9 @@ There are only three buttons, so you can learn it in a few seconds. Keeping the 
 
 ## Screenshots
 
-**Watch the game:** the moving picture below shows a few moments. Click it to open the [full gameplay video](docs/assets/gameplay.mp4) (6 minutes, with sound).
+**Watch the game:** the moving picture below shows a few moments. Click it to open the [full gameplay video](https://drive.google.com/file/d/1NBKFCCwEXiV97gt3-GCh1mnNyNYakNxN/view?usp=sharing) (6 minutes, with sound).
 
-[![A short preview: the menu, the streets of Patan, a fall, the rain and the celebration](docs/assets/preview.webp)](docs/assets/gameplay.mp4)
+[![A short preview: the menu, the streets of Patan, a fall, the rain and the celebration](docs/assets/preview.webp)](https://drive.google.com/file/d/1NBKFCCwEXiV97gt3-GCh1mnNyNYakNxN/view?usp=sharing)
 
 | | |
 | --- | --- |
