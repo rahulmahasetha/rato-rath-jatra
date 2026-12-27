@@ -1,0 +1,33 @@
+{
+  "name": "rato-rath",
+  "version": "1.0.0",
+  "description": "Keep the great Rath of Rato Machhindranath Jatra standing, all the way through Patan.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:single": "tsc --noEmit && vite build --mode single",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "art": "node tools/build-art.mjs"
+  },
+  "dependencies": {
+    "@fontsource/mukta": "^6.0.0",
+    "@fontsource/yatra-one": "^6.0.0",
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}
