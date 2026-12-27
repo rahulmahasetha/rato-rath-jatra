@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Rato Rath: Keep It Standing</title>
+    <meta name="claude:search" content="Rato Rath is a browser balancing game about Rato Machhindranath Jatra, a Rath festival in Patan, Nepal. Players pull ropes left and right to keep a tall swaying Rath upright, and use Pull Force on the drumbeat through four levels. Illustrated brick streets, temples, walking crowds and 3D sound." />
+    <meta name="description" content="Pull the great Rath of Rato Machhindranath Jatra through Patan, Nepal, and don't let it fall." />
+    <meta name="theme-color" content="#1f2a56" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-40 -40 80 80'%3E%3Ccircle r='38' fill='%235b2a33'/%3E%3Ccircle r='27' fill='%23f2a51e'/%3E%3Cpath d='M-21 0Q0-21 21 0Q0 21-21 0Z' fill='%23fff'/%3E%3Ccircle r='9' fill='%231f2a56'/%3E%3C/svg%3E" />
+  </head>
+  <body data-screen="loading">
+    <canvas id="stage" aria-hidden="true"></canvas>
+
+    <main id="ui">
+      <section class="screen" data-for="loading menu" aria-labelledby="title">
+        <h1 id="title">Rato Rath</h1>
+        <p class="lead">Keep the great Rath standing, all the way through Patan.</p>
+        <p class="festival">A game of Rato Machhindranath Jatra, Patan, Nepal</p>
+        <p class="best" data-text="menu-best" hidden></p>
+        <p class="loading" role="status">Waking up the town…</p>
+        <div class="actions">
+          <button type="button" class="primary" data-action="start">Start pulling</button>
+          <button type="button" data-action="continue" hidden></button>
+          <button type="button" data-action="help">How to play</button>
+          <button type="button" data-action="styles">Styles</button>
+        </div>
+      </section>
+
+      <section class="help" data-for="help" aria-labelledby="help-title">
+        <header>
+          <h2 id="help-title">Help</h2>
+          <div role="tablist" aria-label="Help topics">
+            <button type="button" role="tab" id="tab-play" aria-controls="topic-play">How to play</button>
+            <button type="button" role="tab" id="tab-points" aria-controls="topic-points">Points and penalties</button>
+            <button type="button" role="tab" id="tab-rules" aria-controls="topic-rules">Rules</button>
+            <button type="button" role="tab" id="tab-route" aria-controls="topic-route">The route</button>
+          </div>
+          <button type="button" class="light" data-action="close-help">Back</button>
+        </header>
+        <div class="topic" role="tabpanel" id="topic-play" aria-labelledby="tab-play" tabindex="0"></div>
+        <div class="topic" role="tabpanel" id="topic-points" aria-labelledby="tab-points" tabindex="0"></div>
+        <div class="topic" role="tabpanel" id="topic-rules" aria-labelledby="tab-rules" tabindex="0"></div>
+        <div class="topic" role="tabpanel" id="topic-route" aria-labelledby="tab-route" tabindex="0"></div>
+      </section>
+
+      <section class="styles" data-for="styles" aria-labelledby="styles-title">
+        <header>
+          <h2 id="styles-title">Styles</h2>
+          <button type="button" class="light" data-action="close-styles">Done</button>
+        </header>
+        <div>
+          <h3 id="theme-label">Theme</h3>
+          <div class="choices" role="group" aria-labelledby="theme-label" data-choices="theme"></div>
+        </div>
+        <div>
+          <h3 id="rath-label">Rath design</h3>
+          <div class="choices" role="group" aria-labelledby="rath-label" data-choices="rath"></div>
+        </div>
+      </section>
+
+      <section class="hud" data-for="playing" aria-label="Game">
+        <div class="route">
+          <ol data-text="stops"></ol>
+          <p data-text="stretch"></p>
+        </div>
+        <p class="distance"><output data-text="distance" aria-label="Metres travelled">0</output> m <small data-text="journey"></small></p>
+        <div class="score">
+          <span data-text="multiplier" class="multiplier"></span>
+          <output data-text="score" aria-label="Score">0</output>
+        </div>
+        <p class="notice" data-text="notice" role="status" hidden></p>
+        <p class="praise" data-text="praise" aria-hidden="true"></p>
+      </section>
+
+      <section class="controls" data-for="playing" aria-label="Controls">
+        <button type="button" class="pull left" data-control="left">
+          <svg aria-hidden="true" viewBox="0 0 26 26"><path d="M16 4L6 13L16 22" /></svg>
+          <span class="name">Pull left</span>
+          <span class="stamina"><span data-bar="left"></span></span>
+        </button>
+        <button type="button" class="heave" data-control="heave">
+          <span class="ring" data-ring></span>
+          <span class="keys-only">Space: Pull Force</span><span class="touch-only">Pull Force</span>
+        </button>
+        <button type="button" class="pull right" data-control="right">
+          <svg aria-hidden="true" viewBox="0 0 26 26"><path d="M10 4L20 13L10 22" /></svg>
+          <span class="name">Pull right</span>
+          <span class="stamina"><span data-bar="right"></span></span>
+        </button>
+      </section>
+
+      <section class="screen cover" data-for="paused" aria-labelledby="paused-title">
+        <h2 id="paused-title">Paused</h2>
+        <div class="actions">
+          <button type="button" class="primary" data-action="resume">Resume</button>
+          <button type="button" class="light" data-action="styles">Styles</button>
+          <button type="button" class="light" data-action="menu">Quit to menu</button>
+        </div>
+      </section>
+
+      <section class="screen" data-for="fallen" aria-labelledby="fallen-title">
+        <h2 id="fallen-title">The Rath has fallen</h2>
+        <p class="lead" data-text="fall-reason"></p>
+        <dl>
+          <div><dt>Score</dt><dd data-text="fallen-score"></dd></div>
+          <div><dt>Best</dt><dd data-text="fallen-best"></dd></div>
+        </dl>
+        <div class="actions">
+          <button type="button" class="primary" data-action="retry"></button>
+          <button type="button" data-action="menu">Menu</button>
+          <button type="button" data-action="route-help">Help</button>
+        </div>
+      </section>
+
+      <section class="screen" data-for="arrived" aria-labelledby="arrived-title">
+        <h2 id="arrived-title" data-text="arrived-title"></h2>
+        <p class="lead" data-text="arrived-text"></p>
+        <dl>
+          <div><dt>Score</dt><dd data-text="arrived-score"></dd></div>
+          <div><dt>Near falls saved</dt><dd data-text="arrived-saves"></dd></div>
+          <div><dt>Best Pull Force streak</dt><dd data-text="arrived-combo"></dd></div>
+        </dl>
+        <div class="actions">
+          <button type="button" class="primary" data-action="next"></button>
+          <button type="button" data-action="menu">Menu</button>
+        </div>
+      </section>
+
+      <div class="corner">
+        <button type="button" class="icon styles-icon" data-action="styles" data-for="playing" aria-label="Styles: themes and Rath designs">
+          <svg aria-hidden="true" viewBox="0 0 26 26"><path d="M13 3C6.6 3 2.6 7.6 2.6 13S7 23 12.4 23C15 23 15.4 21.2 14.6 19.6C13.8 18 14.8 16.4 16.6 16.4H19.4C22 16.4 23.4 14.6 23.4 12C23.4 7 19 3 13 3Z" /><path class="solid" d="M7.4 11.4a1.7 1.7 0 1 0 .1 0ZM11 7a1.7 1.7 0 1 0 .1 0ZM16.4 7.4a1.7 1.7 0 1 0 .1 0Z" /></svg>
+        </button>
+        <button type="button" class="icon" data-action="route-help" data-for="menu playing" aria-label="Help: the route, weather and road">
+          <svg aria-hidden="true" viewBox="0 0 26 26"><path d="M8.5 9.5C8.5 3.5 18 3.8 18 9.4C18 13 13.2 13 13.2 17" /><path class="solid" d="M11.4 20h3.6v3.6h-3.6Z" /></svg>
+        </button>
+        <button type="button" class="icon" data-action="sound" data-for="menu playing paused fallen arrived" aria-pressed="true" aria-label="Sound">
+          <svg aria-hidden="true" viewBox="0 0 26 26">
+            <path class="solid" d="M3 10V16H8L14 21V5L8 10Z" />
+            <path class="when-on" d="M17.5 9.5Q20 13 17.5 16.5M20.5 6.5Q25 13 20.5 19.5" />
+            <path class="when-off" d="M18 10L24 16M24 10L18 16" />
+          </svg>
+        </button>
+        <button type="button" class="icon" data-action="pause" data-for="playing" aria-label="Pause">
+          <svg aria-hidden="true" viewBox="0 0 26 26"><path class="solid" d="M6 4h5v18H6ZM15 4h5v18h-5Z" /></svg>
+        </button>
+      </div>
+    </main>
+
+    <noscript>Rato Rath needs JavaScript to run.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
