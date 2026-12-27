@@ -1,0 +1,19 @@
+export const INK = '#1F2A56';
+export const VERMILION = '#CF2E2E';
+export const GOLD = '#F2A51E';
+export const PALE_GOLD = '#FFD873';
+export const BRASS = '#D69A2A';
+export const DARK_BRASS = '#8F6112';
+export const WOOD = '#5B2A33';
+export const ROPE = '#E9C98A';
+export const WHITE = '#FFFFFF';
+export const LINEN = '#F4EFE4';
+export const SARI_BLACK = '#191620';
+
+export const BRICKS = ['#A5483A', '#93443B', '#B4584A'];
+export const LEAVES = ['#2E6B3F', '#3F8449', '#5C9E4E', '#28603A'];
+export const SKIN = ['#C48A62', '#A96F49', '#8C5736', '#B97C55'];
+export const CLOTH = ['#2C5F8A', '#D9822B', '#7B3F73', '#E3E0D3', '#2F7D6B', '#B63A3A'];
+export const TOPI = ['#C6402F', '#2B2F4A', '#B98A2E', '#7B3F73', '#2F7D6B'];
+export const HAIR = '#1D1518';
+export const GREY_HAIR = '#CFC9C4';
