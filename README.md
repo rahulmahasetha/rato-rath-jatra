@@ -3,17 +3,22 @@
 A browser game about **Rato Machhindranath Jatra**, the great Rath (chariot) festival of Patan, Nepal.
 Pull the ropes, feel the drums, and don't let the Rath fall.
 
-**[Play it now](https://rahulmahasetha.github.io/rato-rath/)** on a computer or a phone. No installation, no login.
+### ▶ Play it now
+
+- **[rahulmahasetha.github.io/rato-rath-jatra](https://rahulmahasetha.github.io/rato-rath-jatra/)**
+- **[rato-rath-jatra.vercel.app](https://rato-rath-jatra.vercel.app/)** (the same game, in case the first link is slow)
+
+It is free and works on a computer or a phone. There is nothing to install and no login.
 
 ![The title screen: a tall leafy Rath between two rope teams on a brick street in Patan](docs/screenshots/menu.webp)
 
 ## Contents
 
 - [The idea](#the-idea)
+- [Screenshots](#screenshots)
 - [The festival](#the-festival)
 - [How to play](#how-to-play)
 - [Features](#features)
-- [Screenshots](#screenshots)
 - [Technology](#technology)
 - [Run it yourself](#run-it-yourself)
 - [Project structure](#project-structure)
@@ -24,26 +29,73 @@ Pull the ropes, feel the drums, and don't let the Rath fall.
 
 ## The idea
 
-Every year the people of Patan pull a towering, swaying Rath through narrow streets. If it topples, it is taken as a bad omen.
-That is already a game: a balance between moving forward and staying upright.
+Think of a tall tower made of wood and green branches. It stands on big wheels, and its top is always swaying.
+People hold long ropes and pull it through the narrow streets of an old city.
+Everyone is hoping for the same thing: *please don't let it fall.*
 
-The project set out to:
+This is real. It happens every year in Patan, Nepal. The tower is called a **Rath**, and if it falls, people see it as a sign of bad luck.
 
-1. **Turn a real tradition into the main mechanic**, not just a theme on top of a known game.
-2. **Be learned in seconds**: three controls, one goal.
-3. **Feel alive**: every street is full of people, rituals and sound.
-4. **Run anywhere**: one small download, smooth on phones.
+I wanted you to feel that moment, so I made it into a game. **You lead the people who pull the ropes.**
+
+- If the Rath leans to one side, pull it back from the other side.
+- To move forward, press Pull Force with the beat of the drum.
+- Go too fast and it can fall. Go with care and the whole town dances with you at the end.
+
+There are only three buttons, so you can learn it in a few seconds. Keeping the Rath standing all the way is the hard part!
+
+## Screenshots
+
+**Watch the game:** the moving picture below shows a few moments. Click it to open the [full gameplay video](docs/assets/gameplay.mp4) (6 minutes, with sound).
+
+[![A short preview: the menu, the streets of Patan, a fall, the rain and the celebration](docs/assets/preview.webp)](docs/assets/gameplay.mp4)
+
+| | |
+| --- | --- |
+| ![Gameplay on the first level, with the balance arc above the spire](docs/screenshots/gameplay.webp) | ![Heavy rain on a street of old carved houses](docs/screenshots/storm.webp) |
+| Leaving Pulchowk on a clear morning | Sundhara to Lagankhel: the old houses in the rain |
+| ![Tall painted shop houses with striped awnings and marigold garlands](docs/screenshots/bazaar.webp) | ![Plastered houses with balconies and purple trees beside a wide road](docs/screenshots/road.webp) |
+| Gabahal to Sundhara: the bazaar | Lagankhel to Jawalakhel: the wide road |
+| ![The Rath lying across the street](docs/screenshots/fallen.webp) | ![The jewelled vest held up above a dancing crowd in Jawalakhel](docs/screenshots/bhoto-jatra.webp) |
+| Oh no, the Rath has fallen! | The last stop: everyone is dancing in Jawalakhel |
+| ![The street at night, lit by oil lamps, with a gilded Rath](docs/screenshots/night.webp) | ![The Styles panel, with four themes and four Rath designs](docs/screenshots/styles.webp) |
+| Night of lamps, with the gilded Rath | Choosing a style |
+
+![The game on a phone, with touch buttons](docs/screenshots/phone.webp)
 
 ## The festival
 
-Rato Machhindranath, also called Bunga Dyah, is worshipped as the god of rain and harvest. His Rath is built in Pulchowk and pulled by rope
-through the city. The game follows the same route, one level for each stretch:
+The festival is called **Rato Machhindranath Jatra**. The name is easier than it looks:
+
+| Word | What it means |
+| --- | --- |
+| **Rato** | Red, the colour of the god's face |
+| **Machhindranath** | The name of the god. People also call him Bunga Dyah |
+| **Rath** | The tall wooden tower on wheels that carries him |
+| **Jatra** | A street festival |
+
+**Why do people celebrate it?** Farmers need rain to grow their food. People believe that Rato Machhindranath brings the rain and a good harvest.
+So every year, before the rainy season, they put him on a tall Rath and pull him through the city. The festival goes on for a month or more. Families come out of their houses, light small oil lamps called *diyas*, and fold their hands to pray as he passes.
+
+**Where does the Rath go?** It is built in Pulchowk and travels through the old city. You follow the same path in the game:
 
 > Pulchowk → Gabahal → Sundhara → Lagankhel → Jawalakhel
 
-The journey ends in Jawalakhel with **Bhoto Jatra**, when a jewelled vest, the *bhoto*, is held up for the crowd. So does the game.
+| Part of the journey | What you will see |
+| --- | --- |
+| Pulchowk to Gabahal | Brick houses, trees and prayer flags |
+| Gabahal to Sundhara | A busy market with colourful shops |
+| Sundhara to Lagankhel | Old carved houses, stone water taps and heavy rain |
+| Lagankhel to Jawalakhel | A wide road, purple trees and a big celebration at the end |
 
-The deity sits in the Rath's shrine, drawn after the real image: a calm red face, white eyes lined in black, a gold crown, jewellery and garlands.
+**How does it end?** The last day is called **Bhoto Jatra**. A black vest covered with jewels, the *bhoto*, is held up high so that everyone can see it.
+
+There is a lovely old story behind it. A farmer cured the eyes of a snake king's queen, and the king gave him this vest to say thank you. Then a ghost stole it!
+Later, at this very festival, the farmer saw the ghost wearing his vest. Both of them said, "It is mine!" Nobody could prove it, so the vest was left with Rato Machhindranath.
+It is still shown every year, and it is still waiting for its real owner.
+
+When you reach Jawalakhel in the game, look for the vest. It is there too.
+
+The face of the god in the game follows the real one: a calm red face, white eyes, a gold crown and many garlands. I tried to show him with respect.
 
 ## How to play
 
@@ -97,21 +149,6 @@ The **Help** button in the game explains the controls, the points, the rules, an
 - Clear reasons for every fall, so each try teaches something
 - Respects the "reduce motion" setting, works by keyboard alone, and remembers your best score
 
-## Screenshots
-
-| | |
-| --- | --- |
-| ![Gameplay on the first level, with the balance arc above the spire](docs/screenshots/gameplay.webp) | ![Heavy rain on a street of old carved houses](docs/screenshots/storm.webp) |
-| Leaving Pulchowk on a clear morning | Sundhara to Lagankhel: the old quarter in the monsoon |
-| ![Tall painted shop houses with striped awnings and marigold garlands](docs/screenshots/bazaar.webp) | ![Plastered houses with balconies and purple trees beside a wide road](docs/screenshots/road.webp) |
-| Gabahal to Sundhara: the bazaar | Lagankhel to Jawalakhel: the wide road |
-| ![The Rath lying across the street](docs/screenshots/fallen.webp) | ![The jewelled vest held up above a dancing crowd in Jawalakhel](docs/screenshots/bhoto-jatra.webp) |
-| A bad omen | Bhoto Jatra in Jawalakhel |
-| ![The street at night, lit by oil lamps, with a gilded Rath](docs/screenshots/night.webp) | ![The Styles panel, with four themes and four Rath designs](docs/screenshots/styles.webp) |
-| Night of lamps, with the gilded Rath | Choosing a style |
-
-![The game on a phone, with touch buttons](docs/screenshots/phone.webp)
-
 ## Technology
 
 | Tool | Used for |
@@ -123,6 +160,7 @@ The **Help** button in the game explains the controls, the points, the rules, an
 | [sharp](https://sharp.pixelplumbing.com) | Packs the drawn art into sprite sheets |
 | Web Audio API | Sound synthesis and 3D placement |
 | GitHub Actions and Pages | Tests, builds and hosts every version |
+| Vercel | Hosts a second copy of the game |
 
 There is no server and no database, so nothing can go down but the page itself.
 
@@ -131,8 +169,8 @@ There is no server and no database, so nothing can go down but the page itself.
 You need [Node.js](https://nodejs.org) 20 or newer.
 
 ```bash
-git clone https://github.com/rahulmahasetha/rato-rath.git
-cd rato-rath
+git clone https://github.com/rahulmahasetha/rato-rath-jatra.git
+cd rato-rath-jatra
 npm install
 npm run dev
 ```
@@ -165,7 +203,7 @@ Every push to `main` is tested and published by [the workflow](.github/workflows
 │   └── assets/            Sprite sheets made by `npm run art`
 ├── tests/                 Tests for the rules, and full automatic playthroughs
 ├── tools/                 The art, drawn in code, and the tool that packs it
-└── docs/                  Architecture notes and screenshots
+└── docs/                  Architecture notes, screenshots and the gameplay video
 ```
 
 ## How it works
@@ -196,7 +234,7 @@ The tests cover each rule, the ropes, the lamps, the rain and the sound, and an 
 
 **Made by** Rahul Mahaseth for the Festival-Based Game Development Challenge (Round 2) by the Unstop Igniters Club, SRM University-AP, December 2026.
 
-**AI tools.** The code, art and sound were developed with the help of Claude by Anthropic, which the challenge rules allow.
+**AI tools.** The partial code, art and sound were developed with the help of Claude by Anthropic, which the challenge rules allow.
 
 **Art and sound** are original and generated by code in this repository. No images, recordings or templates were taken from elsewhere. The chanting is wordless and is not a real mantra.
 
@@ -212,6 +250,7 @@ The tests cover each rule, the ropes, the lamps, the rain and the sound, and an 
 - [Devotees pull chariot of Rato Machhindranath to Jawalakhel](https://thehimalayantimes.com/ampArticle/166984), The Himalayan Times: the procession and its places
 - [Seasonal Travels of the Valley God](https://rubinmuseum.org/projecthimalayanart/essays/bunga-dya-bunga-lokeshvara-karunamaya-rato-macchendranath/), Rubin Museum, and [The Himalayan Times](https://thehimalayantimes.com/ampArticle/198027): the image of the deity
 - [Rato Machhindranath mounted on chariot](https://risingnepaldaily.com/news/25745), The Rising Nepal: the sacred tree in Lagankhel
+- [The story behind the ornamented vest](https://english.onlinekhabar.com/bhoto-dekhaune-jatra-learn-the-story-behind-ornamented-vest.html), OnlineKhabar: the farmer, the snake king and the ghost
 - [Report on the Bhoto Jatra](https://en.setopati.com/social/166290), Setopati: the display of the jewelled vest
 
 ## License
